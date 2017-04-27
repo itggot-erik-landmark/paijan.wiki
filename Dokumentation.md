@@ -1,9 +1,9 @@
 Dokumentation:
 
 # Lektion 1:
-## Vad har jag gjort:
+### Vad har jag gjort:
 Jag kom på ideen för mitt slutarbete. 
-## Vad var svårt:
+### Vad var svårt:
 Att komma på ideen.
 ## Vad ska jag göra nästa gång:
 Börja skissa på alla sidor och planera projektet. Skapade en repository för projektet.
