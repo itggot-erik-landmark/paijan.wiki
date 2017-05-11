@@ -1,6 +1,6 @@
 # Dokumentation:
 
-## Lektion 1:
+## Lektion 1 (18 april):
 ### Vad har jag gjort:
 Jag kom på ideen för mitt slutarbete. 
 ### Vad var svårt:
@@ -8,10 +8,18 @@ Att komma på ideen.
 ### Vad ska jag göra nästa gång:
 Börja skissa på alla sidor och planera projektet. Skapade en repository för projektet.
 
-## Lektion 2:
+## Lektion 2 (2 maj):
 ### Vad har jag gjort:
 Började skissa på hemsidan och lägga upp vad hemsidan ska inne hålla. Planerade klart.
 ### Vad var svårt:
 Att komma på hur designen skulle se ut och vad hemsidan skulle innehålla.
 ### Vad ska jag göra nästa gång:
 Skissa klart hemsidan och börja på koden.
+
+## Lektion 3 (9 maj):
+### Vad har jag gjort:
+Började med att koda hemsidan. Gjorde nästan klart allt med navigeringsbaren och började på "ajax-loadingen". Beslutade också att inte använda stasis eftersom det inte funkar med det jag ska göra.
+### Vad var svårt:
+Det svåra var att börja med designen och ta reda på hur jag ska lägga upp min arbetsgång. Hade lite problem med att skuggan på logg-diven skuggade över andra delar om navbaren.
+### Vad ska jag göra nästa gång:
+Fortsätta med att utveckla "ajax-loadingen".
