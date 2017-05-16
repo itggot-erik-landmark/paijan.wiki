@@ -23,3 +23,11 @@ Började med att koda hemsidan. Gjorde nästan klart allt med navigeringsbaren o
 Det svåra var att börja med designen och ta reda på hur jag ska lägga upp min arbetsgång. Hade lite problem med att skuggan på logg-diven skuggade över andra delar om navbaren.
 ### Vad ska jag göra nästa gång:
 Fortsätta med att utveckla "ajax-loadingen".
+
+## Lektion 4 (16 maj):
+### Vad har jag gjort:
+Började med att fylla hem-sidan med innehåll och gjorde klart footer.
+### Vad var svårt:
+Internet var så trökt så att jag kunde inte ladda ner ett program jag behövde för att fixa fram bilder på paijan.
+### Vad ska jag göra nästa gång:
+Fortsätta att fylla resten av sidorna med innehåll.
